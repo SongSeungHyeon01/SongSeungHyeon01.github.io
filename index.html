@@ -6,7 +6,7 @@
 <title>송승현 포트폴리오</title>
 <meta name="description" content="문서 수집과 파싱부터 검색, 답변 검증까지 만드는 백엔드 개발자 송승현의 프로젝트">
 <meta property="og:title" content="송승현 포트폴리오">
-<meta property="og:description" content="물어봐 캠퍼스, Knowledge Hub, Glass Calendar, GitHub 트렌딩 봇">
+<meta property="og:description" content="물어봐 캠퍼스, Knowledge Hub, 트립버짓, Glass Calendar, GitHub 트렌딩 봇">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23191c20'/%3E%3Crect x='6' y='13' width='20' height='8' fill='%23ffe45c'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -100,6 +100,7 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
 .finale { background: var(--mark); border-top: 0; padding: 120px 0; }
 .finale p { color: var(--ink); font-size: 18px; margin-top: 20px; }
 
+.trip { background: #e9e3fa; --line: rgba(60, 30, 130, .17); --ink-2: #494160; --ink-3: #5c5475; --bar: #a796d6; }
 .calendar { background: #dfe8e3; --line: rgba(20, 60, 45, .17); --ink-2: #3d4b45; --ink-3: #51605a; --bar: #91aa9f; }
 .bot-bg { background: #17212b; color: #fff; --ink: #fff; --ink-2: #c8d2dc; --ink-3: #a5b3c0; --line: rgba(255, 255, 255, .16); --bar: #6d8193; }
 
@@ -116,6 +117,7 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
 .shots a, .bot figure a { display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
 .shots figcaption, .bot figcaption { margin-top: 10px; }
 .shots.phones { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.trip .shots a { border: 0; border-radius: 0; }
 .shots.three { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 24px; }
 .cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 72px; }
 
@@ -181,6 +183,7 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
       <ul class="index" id="projects">
         <li><a href="#ask-campus"><b>물어봐 캠퍼스</b><span>학교 자료만 근거로 답하는 캠퍼스 Q&amp;A</span><small>팀 프로젝트</small></a></li>
         <li><a href="#knowledge-hub"><b>Knowledge Hub</b><span>내용으로 찾는 사내 문서 검색</span><small>팀 프로젝트</small></a></li>
+        <li><a href="#tripbudget"><b>트립버짓</b><span>영수증 사진과 말로 나눠 내는 여행 가계부</span><small>팀 프로젝트</small></a></li>
         <li><a href="#glass-calendar"><b>Glass Calendar</b><span>바탕화면에 깔아 두는 Windows 캘린더</span><small>개인 프로젝트</small></a></li>
         <li><a href="#trending-bot"><b>GitHub 트렌딩 봇</b><span>새 저장소를 번역해 보내는 텔레그램 봇</span><small>개인 프로젝트</small></a></li>
       </ul>
@@ -279,6 +282,33 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
       <div class="links">
         <a href="https://github.com/SongSeungHyeon01/Knowledge-Hub">코드와 문서</a>
       </div>
+    </div>
+  </section>
+
+  <section id="tripbudget" class="chapter trip">
+    <div class="wrap">
+      <h2>트립버짓</h2>
+      <p class="meta">2026.11 · 2026 SVC Seoul AI 해커톤 하나투어 트랙 · 백엔드, 영수증 분석 담당</p>
+      <p class="summary">영수증을 찍고 "맥주는 하린이랑 도윤"처럼 말하면, 줄마다 나눌 사람을 정해 각자 낼 돈을 계산하는 여행 가계부입니다.</p>
+      <div class="shots phones">
+        <figure><a href="images/tripbudget-capture.webp"><img src="images/tripbudget-capture.webp" width="530" height="1150" loading="lazy" alt="영수증 사진 위에 누가 무엇을 먹었는지 말로 적는 화면"></a><figcaption>찍고 말하기</figcaption></figure>
+        <figure><a href="images/tripbudget-split.webp"><img src="images/tripbudget-split.webp" width="530" height="1150" loading="lazy" alt="케밥, 맥주, 생수 줄마다 나눌 사람과 사람별 몫이 나온 화면"></a><figcaption>줄마다 나누기</figcaption></figure>
+        <figure><a href="images/tripbudget-confirm.webp"><img src="images/tripbudget-confirm.webp" width="530" height="1150" loading="lazy" alt="친구가 내 몫 690리라와 계산 근거를 확인하는 화면"></a><figcaption>친구가 확인</figcaption></figure>
+        <figure><a href="images/tripbudget-room.webp"><img src="images/tripbudget-room.webp" width="530" height="1150" loading="lazy" alt="누가 냈고 누가 충전 중인지 보이는 정산방 화면"></a><figcaption>정산방</figcaption></figure>
+      </div>
+      <p class="note" style="margin-top:12px">화면은 팀원이 만들었습니다. 이름과 금액은 예시입니다.</p>
+      <ul class="points cols">
+        <li>
+          <h3>읽는 건 AI, 계산은 코드</h3>
+          <p>AI는 사진과 말을 읽어 값으로 바꾸기만 합니다. 나누기와 지갑 차감은 코드가 하고, 각자 몫의 합은 항상 결제 금액과 같습니다.</p>
+        </li>
+        <li>
+          <h3>금액이 안 맞으면 한 번만 다시 읽기</h3>
+          <p>줄 합계나 결제자별 금액이 영수증과 다르면 틀린 점을 알려 주고 다시 읽게 합니다. 그래도 다르면 사용자에게 묻습니다.</p>
+        </li>
+      </ul>
+      <p class="stack">JavaScript, Hono, zod, Claude API, React</p>
+      <div class="links"><a href="https://github.com/Hanatour-AI-290/hanatour-290-app">코드와 문서</a></div>
     </div>
   </section>
 
