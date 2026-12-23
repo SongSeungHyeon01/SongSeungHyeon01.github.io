@@ -111,6 +111,7 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
 
 /* 첫 화면 전체를 쓰는 3D 장면 */
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.has3d header a { white-space: nowrap; }
 .has3d header { position: absolute; z-index: 2; left: 0; right: 0; color: #fff; }
 .has3d header nav, .has3d header nav a:hover { color: #fff; }
 .has3d header :focus-visible { outline-color: #fff; }
@@ -486,7 +487,7 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
 </script>
 <script type="module">
 // 3D를 못 쓰는 환경에서는 장면을 빼고 이름과 목록만 보여준다
-import('./stage.js').catch(() => { document.getElementById('tour').remove(); document.body.classList.remove('has3d'); document.querySelector('h1').className = 'wrap'; });
+import('./stage.js?v=de7c9a08').catch(() => { document.getElementById('tour').remove(); document.body.classList.remove('has3d'); document.querySelector('h1').className = 'wrap'; });
 </script>
 </body>
 </html>
