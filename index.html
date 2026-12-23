@@ -93,6 +93,11 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
 /* 프로젝트마다 색이 다른 챕터 */
 .chapter { border-top: 0; padding: 120px 0; }
 .chapter h2, .finale h2 { font-size: clamp(40px, 7vw, 80px); line-height: 1.1; letter-spacing: -.035em; }
+.chapter h2 a { text-decoration: none; }
+.chapter h2 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; text-decoration-color: currentColor; }
+.chapter h2 span { white-space: nowrap; }
+.chapter h2 svg { width: .5em; height: .5em; margin-left: .14em; fill: none; stroke: var(--ink-3); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.chapter h2 a:hover svg { stroke: currentColor; }
 .chapter .meta { margin-top: 16px; }
 .campus { background: #dfe7fb; --line: rgba(25, 40, 90, .16); --ink-2: #3b4660; --ink-3: #4f5b77; --bar: #93a5d6; }
 .hub { background: #14264a; color: #fff; --ink: #fff; --ink-2: #cbd4e6; --ink-3: #a9b7d1; --line: rgba(255, 255, 255, .18); --bar: #7185ad; }
@@ -110,6 +115,7 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
 .index b { font-size: 20px; font-weight: 600; }
 .index a:hover b { text-decoration: underline; text-decoration-thickness: 2px; }
 .index span { color: var(--ink-2); }
+.index i { display: block; font-style: normal; font-size: 15px; color: var(--ink-3); }
 .index small { font-size: 15px; color: var(--ink-3); }
 
 /* 실제 화면 모음 */
@@ -181,9 +187,9 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
       <h1>백엔드 개발자 송승현입니다</h1>
       <p class="lead">문서 수집과 파싱, 검색, 답변 검증을 주로 만들고, 필요한 도구는 직접 만들어 씁니다.</p>
       <ul class="index" id="projects">
-        <li><a href="#knowledge-hub"><b>Knowledge Hub</b><span>내용으로 찾는 사내 문서 검색</span><small>2026.05 ~ 07 · 팀</small></a></li>
-        <li><a href="#ask-campus"><b>물어봐 캠퍼스</b><span>학교 자료만 근거로 답하는 캠퍼스 Q&amp;A</span><small>2026.09 ~ 12 · 팀</small></a></li>
-        <li><a href="#tripbudget"><b>트립버짓</b><span>영수증 사진과 말로 나눠 내는 여행 가계부</span><small>2026.11 · 팀</small></a></li>
+        <li><a href="#knowledge-hub"><b>Knowledge Hub</b><span>내용으로 찾는 사내 문서 검색<i>아산 AX 글로벌 인재양성 프로그램, 기업 연계 과제</i></span><small>2026.05 ~ 07 · 4인 팀 팀장</small></a></li>
+        <li><a href="#ask-campus"><b>물어봐 캠퍼스</b><span>학교 자료만 근거로 답하는 캠퍼스 Q&amp;A<i>유원대학교 캡스톤디자인</i></span><small>2026.09 ~ 12 · 2인 팀 조장</small></a></li>
+        <li><a href="#tripbudget"><b>트립버짓</b><span>영수증 사진과 말로 나눠 내는 여행 가계부<i>2026 SVC Seoul AI 해커톤 하나투어 트랙</i></span><small>2026.11 · 팀</small></a></li>
         <li><a href="#glass-calendar"><b>Glass Calendar</b><span>바탕화면에 깔아 두는 Windows 캘린더</span><small>2026.12 · 개인</small></a></li>
         <li><a href="#trending-bot"><b>GitHub 트렌딩 봇</b><span>새 저장소를 번역해 보내는 텔레그램 봇</span><small>2026.12 · 개인</small></a></li>
       </ul>
@@ -192,8 +198,8 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
 
   <section id="knowledge-hub" class="chapter hub">
     <div class="wrap">
-      <h2>Knowledge Hub</h2>
-      <p class="meta">2026.05 ~ 2026.07 · 기업 연계 과제 · 4인 팀 팀장</p>
+      <h2><a href="https://github.com/SongSeungHyeon01/Knowledge-Hub">Knowledge <span>Hub<svg viewBox="0 0 24 24" role="img" aria-label="GitHub로 이동"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></h2>
+      <p class="meta">2026.05 ~ 2026.07 · 아산 AX 글로벌 인재양성 프로그램(블루문드림) 기업 연계 과제 · 4인 팀 팀장</p>
       <p class="summary">파일 이름을 몰라도 "이런 내용이 있던 문서"로 찾는 폐쇄망용 사내 문서 검색 도구입니다.</p>
       <div class="shots">
         <figure><a href="images/knowledge-hub-search.webp"><img src="images/knowledge-hub-search.webp" width="2000" height="1125" loading="lazy" alt="출입 카드를 잃어버리면 어떻게 하는지 검색해 답이 든 문서와 문장이 표시된 화면"></a><figcaption>통합 검색</figcaption></figure>
@@ -241,7 +247,7 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
 
   <section id="ask-campus" class="chapter campus">
     <div class="wrap">
-        <h2>물어봐 캠퍼스</h2>
+        <h2><a href="https://github.com/SongSeungHyeon01/campus-sllm">물어봐 <span>캠퍼스<svg viewBox="0 0 24 24" role="img" aria-label="GitHub로 이동"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></h2>
         <p class="meta">2026.09 ~ 2026.12 · 유원대학교 캡스톤디자인 · 2인 팀 조장, 백엔드 담당</p>
         <p class="summary">학교 홈페이지 자료만을 근거로 학생 질문에 답하고, 자료에 없으면 찾을 수 없다고 답하는 Q&amp;A 서비스입니다.</p>
         <div class="shots phones">
@@ -287,7 +293,7 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
 
   <section id="tripbudget" class="chapter trip">
     <div class="wrap">
-      <h2>트립버짓</h2>
+      <h2><a href="https://github.com/Hanatour-AI-290/hanatour-290-app"><span>트립버짓<svg viewBox="0 0 24 24" role="img" aria-label="GitHub로 이동"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></h2>
       <p class="meta">2026.11 · 2026 SVC Seoul AI 해커톤 하나투어 트랙 · 백엔드, 영수증 분석 담당</p>
       <p class="summary">영수증을 찍고 "맥주는 하린이랑 도윤"처럼 말하면, 줄마다 나눌 사람을 정해 각자 낼 돈을 계산하는 여행 가계부입니다.</p>
       <div class="shots phones">
@@ -314,7 +320,7 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
 
   <section id="glass-calendar" class="chapter calendar">
     <div class="wrap">
-      <h2>Glass Calendar</h2>
+      <h2><a href="https://github.com/SongSeungHyeon01/desktop-calendar-widget">Glass <span>Calendar<svg viewBox="0 0 24 24" role="img" aria-label="GitHub로 이동"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></h2>
       <p class="meta">2026.12 · 개인 프로젝트 · Windows 앱</p>
       <p class="summary">바탕화면에 깔아 두고 쓰는 반투명 캘린더입니다. 적은 할 일은 휴대폰의 Google 캘린더에서도 보입니다.</p>
       <div class="shots">
@@ -338,7 +344,7 @@ h3 { font-size: 20px; line-height: 1.45; font-weight: 600; }
   <section id="trending-bot" class="chapter bot-bg">
     <div class="wrap split bot">
       <div>
-        <h2>GitHub 트렌딩 봇</h2>
+        <h2><a href="https://github.com/SongSeungHyeon01/github-trending-telegram">GitHub 트렌딩 <span>봇<svg viewBox="0 0 24 24" role="img" aria-label="GitHub로 이동"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></h2>
         <p class="meta">2026.12 · 개인 프로젝트 · 텔레그램 봇</p>
         <p class="summary">트렌딩에서 처음 보는 저장소만 골라 한국어로 번역해 매일 아침 텔레그램으로 보냅니다.</p>
         <ul class="points">
